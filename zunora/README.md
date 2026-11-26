@@ -71,7 +71,7 @@ ZUNORA is **actively in development**. Interfaces, functionality and architectur
 
 Planned repository updates include new screenshots, product documentation and development milestones.
 
-## Privacy-conscious screenshots\n\nScreenshots that exposed personal account identifiers or other users’ profile handles were excluded or anonymized before publication.\n\n## Repository scope
+## Repository scope
 
 This repository is intended as a portfolio showcase. It currently contains:
 
