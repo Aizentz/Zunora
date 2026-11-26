@@ -1,70 +1,91 @@
-# ZUNORA — Project Overview
+# ZUNORA — Product & Technical Overview
 
-## 1. Project summary
+## 1. Product Overview
 
-ZUNORA is an Android music application currently under development. Its goal is to bring together music discovery, personal music organization and playback in a cohesive mobile experience.
+**ZUNORA** is a modern music streaming application for Android, built with Kotlin and Jetpack Compose.
 
-This document describes the product direction and the areas visible in the current application screenshots. It is a portfolio overview, not a complete technical specification.
+The project aims to deliver a complete music experience by combining music discovery, personalized libraries, playlist management, and audio playback with a modern interface.
 
-## 2. Product areas
+Beyond streaming, ZUNORA explores features such as offline listening, collaborative playlists, lyrics, and contextual music experiences.
 
-### Home and discovery
-The home experience presents music recommendations and curated content. The discovery area includes categories and chart-style listings.
+## 2. Core Features
 
-### Personal library
-The library interface groups a user's playlists, artists, albums and liked tracks.
+- **Home & Music Discovery:** Browse music and discover content through dedicated discovery experiences.
+- **Personal Library:** Organize and access saved music and playlists.
+- **Playlist Management:** Create and manage personal playlists.
+- **Collaborative Playlists:** Support collaborative playlist experiences.
+- **Audio Player:** Dedicated full-screen player and persistent mini-player.
+- **Lyrics:** Integrated lyrics presentation during music playback.
+- **Artist Pages:** Explore artist-related content.
+- **Offline Experience:** Local music availability and basic offline functionality.
+- **Bluetooth Integration:** Support for Bluetooth-related device interactions.
+- **Story Studio:** A dedicated space for creating music-related visual stories.
 
-### Playlists
-The application includes playlist browsing and creation interfaces. The screenshots also show a collaborative playlist creation flow.
+## 3. Technology Stack
 
-### Playback
-ZUNORA includes a full-screen player and a persistent mini-player. The player interface presents track artwork, playback controls and additional actions.
+| Technology | Purpose |
+|---|---|
+| Kotlin | Primary programming language |
+| Jetpack Compose | Declarative UI development |
+| Android Architecture Components | Lifecycle-aware application structure |
+| ExoPlayer / Media3 | Audio playback and media management |
+| Room | Local database and persistence |
+| Supabase | Backend services and remote data |
+| Kotlin Coroutines | Asynchronous operations |
 
-### Lyrics
-A dedicated lyrics interface is represented in the current screenshots, including a synchronized-lyrics presentation.
+## 4. Architecture
 
-### Artist pages
-Artist screens bring together artist information, albums and popular tracks.
+ZUNORA follows a modular application structure designed to separate interface responsibilities, business logic, and data management.
 
-### Bluetooth
-A Bluetooth device interface supports discovery and presentation of nearby audio devices.
+The main architectural areas include:
 
-### Story Studio
-Story Studio is a visual music-story creation interface with style selection and a story preview.
+- **Presentation:** Screens, UI components, and ViewModels built with Jetpack Compose.
+- **Domain:** Application logic and use cases.
+- **Data:** Repository implementations and data sources.
+- **Core:** Shared infrastructure, including media playback and network-related components.
 
-### Profile and settings
-The profile area presents account information and preferences such as application theme, audio quality and automatic playback settings.
+This separation helps keep application responsibilities organized and supports future maintenance and development.
 
-## 3. Technology direction
+## 5. Backend & Local Persistence
 
-The project is built for Android and uses Kotlin. The technology stack includes or is being integrated around:
+### Supabase
 
-- Kotlin
-- Jetpack Compose
-- AndroidX and lifecycle-aware architecture components
-- ExoPlayer / Media3 for media playback
-- Room for local persistence
-- Supabase for backend services
+Supabase provides the remote backend infrastructure used by ZUNORA.
 
-This overview intentionally avoids implementation claims beyond the current project context. The architecture and integrations may change during development.
+It supports application features involving authentication and remotely stored application data.
 
-## 4. Development status
+### Room Database
 
-ZUNORA is not yet presented as a finished product. Screenshots document the current visual state, while functionality and integrations continue to evolve.
+Room provides local persistence on Android.
 
-Future updates to this document may cover:
-- Offline-first behavior and local data availability
-- Download management
-- Playback and queue behavior
-- Backend integration details
-- Accessibility and UI refinement
+It supports the application's local data layer and contributes to offline functionality by making selected information available without relying entirely on a network connection.
 
-These are development topics, not claims that every item is already complete.
+## 6. Audio Playback & Offline Experience
 
-## 5. Repository policy
+Audio playback is powered by ExoPlayer through Android Media3.
 
-This public repository is a portfolio showcase. It contains documentation and selected visual assets only. Application source code is intentionally excluded for now and may be published separately in the future.
+The playback system is designed to support the application's full player and mini-player experiences.
 
-## 6. Media and third-party content
+ZUNORA also includes offline-oriented functionality, combining local persistence and media download capabilities to provide a more resilient experience when network connectivity is unavailable.
 
-Third-party artist imagery, album artwork and music-related content visible in screenshots are used only to demonstrate the application's interface. Rights remain with their respective owners.
+## 7. Development Status
+
+**ZUNORA is an ongoing independent development project.**
+
+The application is actively evolving, with continued work on its architecture, user experience, playback infrastructure, and feature set.
+
+This repository serves as a public presentation of the project. The application source code is maintained separately and is not included here.
+
+## 8. Project Goals
+
+The long-term goals of ZUNORA include:
+
+- Refining the overall music listening experience.
+- Improving offline capabilities and local data management.
+- Expanding music discovery and personalization.
+- Strengthening application architecture and reliability.
+- Continuing to develop a cohesive and polished Android experience.
+
+---
+
+*ZUNORA — A modern music experience, designed for Android.*
